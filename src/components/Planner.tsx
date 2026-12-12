@@ -80,13 +80,13 @@ export function Planner({ school, mode, medians, onBrowse, onPick }: Props) {
           Rates and the rebate are planning assumptions, not a bid.
         </p>
         <div className="mt-3 flex flex-wrap gap-2 text-sm">
-          <button type="button" className="border border-line px-3 py-2" onClick={onBrowse}>Choose from the explorer</button>
-          <button type="button" className="border border-line px-3 py-2" onClick={() => setCustom((value) => !value)}>
+          <button type="button" className="btn-secondary" onClick={onBrowse}>Choose from the explorer</button>
+          <button type="button" className="btn-secondary" onClick={() => setCustom((value) => !value)}>
             {custom ? 'Use selected building' : 'Enter a custom building'}
           </button>
           <button
             type="button"
-            className="bg-pine px-3 py-2 text-panel"
+            className="btn-primary"
             onClick={() => {
               const whitney = schools.find((row) => row.name.includes('Whitney Young'))
               if (!whitney) return

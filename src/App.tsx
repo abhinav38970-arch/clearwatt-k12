@@ -2,21 +2,23 @@ import { useMemo, useState } from 'react'
 import { schools, schoolKey, type School } from './data/schools'
 import { Explorer } from './components/Explorer'
 import { LeakDetector } from './components/LeakDetector'
+import { Overview } from './components/Overview'
 import { Planner } from './components/Planner'
 import { EPA_K12_URL, EPA_MEDIAN_URL, SOURCES } from './lib/constants'
 import type { BenchmarkMode } from './lib/waste'
 import { cityMedians } from './lib/waste'
 
-type Tab = 'explorer' | 'leaks' | 'planner'
+type Tab = 'overview' | 'explorer' | 'leaks' | 'planner'
 
 const TABS: { id: Tab; label: string }[] = [
+  { id: 'overview', label: 'Overview' },
   { id: 'explorer', label: 'Waste explorer' },
   { id: 'leaks', label: 'Leak detector' },
   { id: 'planner', label: 'Retrofit planner' },
 ]
 
 export default function App() {
-  const [tab, setTab] = useState<Tab>('explorer')
+  const [tab, setTab] = useState<Tab>('overview')
   const [mode, setMode] = useState<BenchmarkMode>('national')
   const [selectedKey, setSelectedKey] = useState<string | null>(null)
   const medians = useMemo(() => cityMedians(schools), [])
@@ -25,6 +27,12 @@ export default function App() {
   function openSchool(school: School, nextTab?: Tab) {
     setSelectedKey(schoolKey(school))
     if (nextTab) setTab(nextTab)
+  }
+
+  function openWhitney() {
+    const whitney = schools.find((school) => school.name.includes('Whitney Young'))
+    if (whitney) setSelectedKey(schoolKey(whitney))
+    setTab('planner')
   }
 
   return (
@@ -44,7 +52,7 @@ export default function App() {
                 type="button"
                 aria-pressed={tab === item.id}
                 onClick={() => setTab(item.id)}
-                className={`px-3 py-2 text-sm ${tab === item.id ? 'bg-panel text-ink' : 'text-panel/80 hover:text-panel'}`}
+                className={`px-3 py-2 text-sm ${tab === item.id ? 'bg-pine text-white' : 'text-panel/75 hover:bg-white/10 hover:text-white'}`}
               >
                 {item.label}
               </button>
@@ -53,7 +61,17 @@ export default function App() {
         </div>
       </header>
 
-      <main className="mx-auto max-w-6xl px-4 py-6">
+      <main className="mx-auto max-w-6xl px-4 py-8">
+        {tab === 'overview' && (
+          <Overview
+            onExplore={() => setTab('explorer')}
+            onLeaks={() => setTab('leaks')}
+            onWhitney={openWhitney}
+            onBenchmark={() => setTab('explorer')}
+            onDiagnose={() => setTab('leaks')}
+            onAct={() => setTab('planner')}
+          />
+        )}
         {tab === 'explorer' && (
           <Explorer
             schools={schools}

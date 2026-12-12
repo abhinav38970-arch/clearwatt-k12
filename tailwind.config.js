@@ -4,12 +4,12 @@ export default {
   theme: {
     extend: {
       colors: {
-        paper: '#ebe6dc',
-        panel: '#f7f4ee',
-        ink: '#1a1916',
-        mute: '#5e584e',
-        line: '#d5cfc3',
-        pine: '#1b4336',
+        paper: '#F6F4EE',
+        panel: '#ffffff',
+        ink: '#181A18',
+        mute: '#5c584e',
+        line: '#d9d3c7',
+        pine: '#1B4D3E',
         moss: '#e5f0e9',
         clay: '#8d322c',
         claybg: '#f8ece8',
