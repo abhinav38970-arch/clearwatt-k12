@@ -94,7 +94,7 @@ export function LeakDetector() {
   }
 
   function downloadSample() {
-    downloadText('clearwatt-whitney-young-sample.csv', sampleWhitneyCsv())
+    downloadText('edusave-whitney-young-sample.csv', sampleWhitneyCsv())
   }
 
   return (
@@ -166,7 +166,7 @@ export function LeakDetector() {
             <p className="mt-1 text-sm text-mute">{weather?.note}</p>
           </div>
           {analysis?.ok && (
-            <button type="button" className="border border-line px-3 py-2 text-sm" onClick={() => downloadText('clearwatt-meter-scan.csv', monthsToCsv(rows))}>
+            <button type="button" className="border border-line px-3 py-2 text-sm" onClick={() => downloadText('edusave-meter-scan.csv', monthsToCsv(rows))}>
               Export this scan
             </button>
           )}
@@ -202,8 +202,8 @@ export function LeakDetector() {
                   />
                   <Tooltip formatter={(value) => formatNumber(typeof value === 'number' ? value : Number(value))} />
                   <Legend wrapperStyle={{ fontSize: 12 }} />
-                  <Line type="monotone" dataKey="kwh" name="Actual kWh" stroke="#8d322c" dot={false} isAnimationActive={false} />
-                  <Line type="monotone" dataKey="predicted" name="Weather model" stroke="#1b4336" dot={false} isAnimationActive={false} />
+                  <Line type="monotone" dataKey="kwh" name="Actual kWh" stroke="#164E4A" strokeDasharray="5 3" dot={false} isAnimationActive={false} />
+                  <Line type="monotone" dataKey="predicted" name="Weather model" stroke="#1B4D3E" dot={false} isAnimationActive={false} />
                 </LineChart>
               </ResponsiveContainer>
             </div>

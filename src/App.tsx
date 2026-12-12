@@ -37,11 +37,11 @@ export default function App() {
 
   return (
     <div className="min-h-screen">
-      <header className="no-print border-b border-ink/15 bg-ink text-panel">
-        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-4 sm:flex-row sm:items-end sm:justify-between">
+      <header className="no-print border-b border-line bg-white">
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="font-serif text-3xl leading-none tracking-tight">ClearWatt</p>
-            <p className="mt-1 max-w-xl text-sm text-panel/80">
+            <p className="font-serif text-3xl leading-none tracking-tight text-ink">EduSave</p>
+            <p className="mt-1 max-w-xl text-sm text-mute">
               K-12 school energy and utility waste auditor. Buildings reported to city benchmarking programs — public, private, and religious.
             </p>
           </div>
@@ -52,7 +52,7 @@ export default function App() {
                 type="button"
                 aria-pressed={tab === item.id}
                 onClick={() => setTab(item.id)}
-                className={`px-3 py-2 text-sm ${tab === item.id ? 'bg-pine text-white' : 'text-panel/75 hover:bg-white/10 hover:text-white'}`}
+                className={`px-3 py-1.5 text-sm ${tab === item.id ? 'bg-pine text-white' : 'text-mute hover:text-ink'}`}
               >
                 {item.label}
               </button>
@@ -61,7 +61,7 @@ export default function App() {
         </div>
       </header>
 
-      <main className="mx-auto max-w-6xl px-4 py-8">
+      <main className="mx-auto max-w-6xl px-4 py-5">
         {tab === 'overview' && (
           <Overview
             onExplore={() => setTab('explorer')}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the ClearWatt school benchmark from the bundled extract + city feeds.
+"""Rebuild the EduSave school benchmark from the bundled extract + city feeds.
 
 The checked-in file at src/data/schools_benchmark.json is the app's source of
 truth. Re-run this only when refreshing public data (network required):
@@ -29,7 +29,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "src" / "data" / "schools_benchmark.json"
-CACHE = Path("/tmp/clearwatt-raw")
+CACHE = Path("/tmp/edusave-raw")
 
 MEDIAN = 48.5
 KBTU_PER_KWH = 3.412

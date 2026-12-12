@@ -21,14 +21,14 @@ export function Overview({ onExplore, onLeaks, onWhitney, onBenchmark, onDiagnos
   const teachers = Math.round(national.recoverableCost / 100_000)
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-5">
       <section className="max-w-3xl">
         <p className="stat-label">Chicago · New York City · Seattle</p>
-        <h1 className="mt-2 font-serif text-4xl leading-tight tracking-tight text-ink sm:text-5xl">
+        <h1 className="mt-1 font-serif text-4xl leading-tight tracking-tight text-ink">
           School energy waste, named by building.
         </h1>
         <p className="mt-3 text-base leading-relaxed text-mute">
-          ClearWatt reads municipal benchmarking filings and shows which K-12 buildings are using more energy than the EPA median, where the bill is leaking, and which fixes pay back.
+          EduSave reads municipal benchmarking filings and shows which K-12 buildings are using more energy than the EPA median, where the bill is leaking, and which fixes pay back.
         </p>
       </section>
 
@@ -68,7 +68,7 @@ export function Overview({ onExplore, onLeaks, onWhitney, onBenchmark, onDiagnos
       </div>
 
       <section>
-        <h2 className="font-serif text-2xl">Who ClearWatt is built for</h2>
+        <h2 className="font-serif text-2xl">Who uses EduSave</h2>
         <div className="mt-3 grid gap-3 md:grid-cols-3">
           <Audience
             title="Facilities directors"
@@ -109,8 +109,8 @@ export function Overview({ onExplore, onLeaks, onWhitney, onBenchmark, onDiagnos
 
 function Stat({ value, label, note }: { value: string; label: string; note: string }) {
   return (
-    <div className="border border-ink/15 bg-white px-4 py-4">
-      <p className="num text-3xl leading-none text-ink sm:text-4xl">{value}</p>
+    <div className="border border-line bg-white px-3 py-3">
+      <p className="num text-3xl leading-none text-ink">{value}</p>
       <p className="mt-3 text-sm font-medium text-ink">{label}</p>
       <p className="mt-1 text-xs leading-relaxed text-mute">{note}</p>
     </div>

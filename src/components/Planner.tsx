@@ -272,11 +272,11 @@ function Memo({
       <div className="no-print mb-4 flex flex-wrap gap-2">
         <button type="button" className="border border-line px-3 py-2 text-sm" onClick={onBack}>Back to planner</button>
         <button type="button" className="bg-ink px-3 py-2 text-sm text-panel" onClick={() => window.print()}>Print / save PDF</button>
-        <button type="button" className="border border-line px-3 py-2 text-sm" onClick={() => download('clearwatt-action-memo.csv', csv, 'text/csv')}>Export CSV</button>
-        <button type="button" className="border border-line px-3 py-2 text-sm" onClick={() => download('clearwatt-action-memo.json', JSON.stringify(payload, null, 2), 'application/json')}>Export JSON</button>
+        <button type="button" className="border border-line px-3 py-2 text-sm" onClick={() => download('edusave-action-memo.csv', csv, 'text/csv')}>Export CSV</button>
+        <button type="button" className="border border-line px-3 py-2 text-sm" onClick={() => download('edusave-action-memo.json', JSON.stringify(payload, null, 2), 'application/json')}>Export JSON</button>
       </div>
       <article id="action-memo" className="print-sheet panel mx-auto max-w-3xl bg-white p-6 sm:p-8">
-        <p className="stat-label">ClearWatt · school board action memo</p>
+        <p className="stat-label">EduSave · school board action memo</p>
         <h1 className="mt-1 font-serif text-3xl leading-tight">{building.name}</h1>
         <p className="text-sm text-mute">{building.address ? `${building.address} · ` : ''}{building.city}</p>
         <p className="mt-4 text-sm leading-relaxed">
