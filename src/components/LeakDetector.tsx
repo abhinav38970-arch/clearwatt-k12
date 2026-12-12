@@ -190,12 +190,18 @@ export function LeakDetector() {
             </ul>
             <div className="mt-4 h-64">
               <ResponsiveContainer width="100%" height="100%">
-                <LineChart data={chart} margin={{ top: 8, right: 8, bottom: 0, left: 0 }}>
+                <LineChart data={chart} margin={{ top: 8, right: 12, bottom: 0, left: 8 }}>
                   <CartesianGrid stroke="#e4dfd4" />
-                  <XAxis dataKey="label" tick={{ fontSize: 11 }} stroke="#5e584e" />
-                  <YAxis tick={{ fontSize: 11 }} stroke="#5e584e" width={48} />
-                  <Tooltip />
-                  <Legend />
+                  <XAxis dataKey="label" tick={{ fontSize: 11 }} stroke="#5e584e" label={{ value: 'Month', position: 'insideBottomRight', offset: -4, fontSize: 11, fill: '#5c584e' }} />
+                  <YAxis
+                    tick={{ fontSize: 11 }}
+                    stroke="#5e584e"
+                    width={46}
+                    tickFormatter={formatAxisKwh}
+                    label={{ value: 'kWh', angle: -90, position: 'insideLeft', fontSize: 11, fill: '#5c584e' }}
+                  />
+                  <Tooltip formatter={(value) => formatNumber(typeof value === 'number' ? value : Number(value))} />
+                  <Legend wrapperStyle={{ fontSize: 12 }} />
                   <Line type="monotone" dataKey="kwh" name="Actual kWh" stroke="#8d322c" dot={false} isAnimationActive={false} />
                   <Line type="monotone" dataKey="predicted" name="Weather model" stroke="#1b4336" dot={false} isAnimationActive={false} />
                 </LineChart>
@@ -246,6 +252,16 @@ function Mini({ label, value }: { label: string; value: string }) {
       <p className="num text-lg">{value}</p>
     </div>
   )
+}
+
+function formatAxisKwh(value: number): string {
+  const abs = Math.abs(value)
+  if (abs >= 1_000_000) {
+    const millions = value / 1_000_000
+    return `${Number.isInteger(millions) ? millions.toFixed(0) : millions.toFixed(1)}M`
+  }
+  if (abs >= 1_000) return `${Math.round(value / 1_000)}k`
+  return String(value)
 }
 
 function downloadText(filename: string, content: string) {

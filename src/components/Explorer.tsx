@@ -3,6 +3,7 @@ import {
   Bar,
   BarChart,
   CartesianGrid,
+  Legend,
   ReferenceLine,
   ResponsiveContainer,
   Scatter,
@@ -19,7 +20,7 @@ import { equivalents, wasteFor, buildProof, type BenchmarkMode } from '../lib/wa
 
 const PAGE = 40
 const CITY_COLOR: Record<City, string> = {
-  Chicago: '#1b4336',
+  Chicago: '#1B4D3E',
   'New York City': '#1c3d5a',
   Seattle: '#8a5a28',
 }
@@ -213,13 +214,15 @@ export function Explorer({ schools, mode, medians, selectedKey, onMode, onSelect
                 <XAxis dataKey="eui" type="number" name="Site EUI" tick={{ fontSize: 11 }} stroke="#5e584e" />
                 <YAxis dataKey="score" type="number" name="Score" domain={[0, 100]} tick={{ fontSize: 11 }} stroke="#5e584e" width={32} />
                 <Tooltip formatter={(value, name) => [typeof value === 'number' ? value.toFixed?.(1) ?? value : value, name]} />
-                <ReferenceLine x={48.5} stroke="#1b4336" strokeDasharray="4 3" />
+                <ReferenceLine x={48.5} stroke="#1B4D3E" strokeDasharray="4 3" />
                 {(['Chicago', 'New York City', 'Seattle'] as const).map((name) => (
                   <Scatter key={name} name={name} data={scatter.filter((row) => row.city === name)} fill={CITY_COLOR[name]} isAnimationActive={false} />
                 ))}
+                <Legend wrapperStyle={{ fontSize: 12 }} />
               </ScatterChart>
             </ResponsiveContainer>
           </div>
+          <p className="mt-1 text-xs text-mute">Horizontal axis is site EUI (kBtu/sq ft). Vertical axis is the ENERGY STAR score. The dashed line is the national median, 48.5.</p>
         </div>
         <div className="panel p-3 lg:col-span-2">
           <p className="stat-label mb-2">Buildings by site EUI bin</p>
@@ -233,6 +236,7 @@ export function Explorer({ schools, mode, medians, selectedKey, onMode, onSelect
                 <Bar dataKey="Chicago" stackId="a" fill={CITY_COLOR.Chicago} isAnimationActive={false} />
                 <Bar dataKey="New York City" stackId="a" fill={CITY_COLOR['New York City']} isAnimationActive={false} />
                 <Bar dataKey="Seattle" stackId="a" fill={CITY_COLOR.Seattle} isAnimationActive={false} />
+                <Legend wrapperStyle={{ fontSize: 12 }} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -311,10 +315,29 @@ export function Explorer({ schools, mode, medians, selectedKey, onMode, onSelect
             </label>
           </div>
         </div>
-        <p className="mt-3 text-sm text-mute">
-          Showing {formatNumber(visible.length ? page * PAGE + 1 : 0)}–{formatNumber(Math.min(sorted.length, page * PAGE + visible.length))} of {formatNumber(sorted.length)}.
-          Default rank is site EUI divided by that city’s median, so a huge efficient building does not outrank a small intense one.
-        </p>
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+          <p className="text-sm text-mute">
+            Showing {formatNumber(visible.length ? page * PAGE + 1 : 0)}–{formatNumber(Math.min(sorted.length, page * PAGE + visible.length))} of {formatNumber(sorted.length)}.
+            Ranked by site EUI divided by that city’s median.
+          </p>
+          <button
+            type="button"
+            className="btn-secondary"
+            onClick={() => {
+              const whitney = schools.find((row) => row.name.includes('Whitney Young'))
+              if (!whitney) return
+              setCity('All')
+              setQuery('')
+              setScore('all')
+              setDoubleOnly(false)
+              setHideFlagged(false)
+              setOpenKey(schoolKey(whitney))
+              onSelect(whitney)
+            }}
+          >
+            Whitney Young case study
+          </button>
+        </div>
 
         <div className="mt-3 hidden md:block">
           <table className="w-full text-left text-sm">
@@ -332,7 +355,7 @@ export function Explorer({ schools, mode, medians, selectedKey, onMode, onSelect
               {visible.map(({ school, waste }) => (
                 <tr
                   key={schoolKey(school)}
-                  className={`cursor-pointer border-b border-line/80 ${schoolKey(school) === selectedKey ? 'bg-moss' : 'hover:bg-white'}`}
+                  className={`cursor-pointer border-b border-line/80 ${schoolKey(school) === selectedKey ? 'bg-moss' : 'hover:bg-paper'}`}
                   onClick={() => {
                     setOpenKey(schoolKey(school))
                     onSelect(school)

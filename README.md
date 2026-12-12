@@ -26,6 +26,8 @@ No other national statistics are claimed.
 
 ## Screenshots
 
+![Overview](docs/screenshots/landing.png)
+
 ![Waste explorer](docs/screenshots/explorer.png)
 
 ![Leak detector](docs/screenshots/leak-detector.png)
