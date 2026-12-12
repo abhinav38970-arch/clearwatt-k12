@@ -20,7 +20,7 @@ import { equivalents, wasteFor, buildProof, type BenchmarkMode } from '../lib/wa
 
 const PAGE = 40
 const CITY_COLOR: Record<City, string> = {
-  Chicago: '#1B4D3E',
+  Chicago: '#164E4A',
   'New York City': '#1c3d5a',
   Seattle: '#8a5a28',
 }
@@ -214,7 +214,7 @@ export function Explorer({ schools, mode, medians, selectedKey, onMode, onSelect
                 <XAxis dataKey="eui" type="number" name="Site EUI" tick={{ fontSize: 11 }} stroke="#5e584e" />
                 <YAxis dataKey="score" type="number" name="Score" domain={[0, 100]} tick={{ fontSize: 11 }} stroke="#5e584e" width={32} />
                 <Tooltip formatter={(value, name) => [typeof value === 'number' ? value.toFixed?.(1) ?? value : value, name]} />
-                <ReferenceLine x={48.5} stroke="#1B4D3E" strokeDasharray="4 3" />
+                <ReferenceLine x={48.5} stroke="#164E4A" strokeDasharray="4 3" />
                 {(['Chicago', 'New York City', 'Seattle'] as const).map((name) => (
                   <Scatter key={name} name={name} data={scatter.filter((row) => row.city === name)} fill={CITY_COLOR[name]} isAnimationActive={false} />
                 ))}

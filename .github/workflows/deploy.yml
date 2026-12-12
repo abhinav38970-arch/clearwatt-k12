@@ -1,4 +1,4 @@
-name: Deploy ClearWatt to GitHub Pages
+name: Deploy EduSave to GitHub Pages
 
 on:
   push:

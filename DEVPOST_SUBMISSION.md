@@ -1,4 +1,4 @@
-# ClearWatt — Devpost submission
+# EduSave — Devpost submission
 
 **Tagline:** K-12 school energy and utility waste auditor
 
@@ -10,7 +10,7 @@ EPA ENERGY STAR says K-12 districts spend over $8 billion a year on energy and t
 
 ## What it does
 
-ClearWatt loads **2,312** K-12 school buildings reported to Chicago, New York City, and Seattle — public, private, and religious — and turns them into three tools:
+EduSave loads **2,312** K-12 school buildings reported to Chicago, New York City, and Seattle — public, private, and religious — and turns them into three tools:
 
 1. **Waste explorer.** 1,818 buildings (78.6%) sit above the EPA median. Reported bills are **$392.8 million a year**. A 30% cap on excess use leaves **$86.6 million a year** and **276,724 metric tons of CO₂e** that a screen can defend. Against each city’s own median the recoverable figure is **$43.1 million**. Weather-normalized EUI is still above 48.5 for **87.2%** of Chicago and New York rows that report it (82.6% across all three cities). The list ranks buildings by EUI versus their city median, not by raw dollars, and it shows the data year plus quality flags.
 2. **Leak detector.** Upload a year of electricity and gas, or open a built-in Whitney Young, Seattle boiler, or NYC chiller profile. Use is weather-normalized per billing day against heating and cooling degree days. Modified z-scores flag the months, with an offline climate-normal fallback.
@@ -20,7 +20,7 @@ No paid keys. The page works offline after load; Open-Meteo is optional.
 
 ## How we built it
 
-Vite, React, TypeScript, Tailwind, Recharts, Vitest. The committee-verified `schools_benchmark.json` is bundled. NYC campus parents (143), duplicate BIN pairs (24), and demolished or inactive Seattle rows (7) are already out. NYC grid electricity is kept in kBtu — it is not multiplied by 3.412. GitHub Actions publishes `dist/` to GitHub Pages at `/clearwatt-k12/`.
+Vite, React, TypeScript, Tailwind, Recharts, Vitest. The committee-verified `schools_benchmark.json` is bundled. NYC campus parents (143), duplicate BIN pairs (24), and demolished or inactive Seattle rows (7) are already out. NYC grid electricity is kept in kBtu — it is not multiplied by 3.412. GitHub Actions publishes `dist/` to GitHub Pages at `/edusave/`.
 
 ## Challenges
 

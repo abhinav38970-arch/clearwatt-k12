@@ -1,4 +1,6 @@
-# ClearWatt
+# EduSave
+
+Repository: <https://github.com/abhinav38970-arch/edusave>. Published site: <https://abhinav38970-arch.github.io/edusave/>.
 
 K-12 school energy and utility waste auditor for buildings reported to city benchmarking programs in Chicago, New York City, and Seattle. The file covers public, private, and religious schools. No paid API keys. The app runs in the browser.
 
@@ -52,7 +54,7 @@ flowchart LR
   Normals[Bundled degree-day normals] --> Leaks
 ```
 
-GitHub Pages serves `dist/` at `/clearwatt-k12/`. There is no backend.
+GitHub Pages serves `dist/` at `/edusave/`. There is no backend.
 
 ## Run locally
 
@@ -63,7 +65,7 @@ npm run build
 npm run preview
 ```
 
-Open `http://127.0.0.1:4173/clearwatt-k12/`.
+Open `http://127.0.0.1:4173/edusave/`.
 
 ## Data and methodology
 
@@ -100,4 +102,4 @@ This project was built with AI-assisted coding in Cursor for the Dev Winter of C
 
 ## Deploy
 
-Pushing `main` runs `.github/workflows/deploy.yml`, which tests, builds, and publishes `dist/` to GitHub Pages for the `clearwatt-k12` repository (`base: '/clearwatt-k12/'`).
+Pushing `main` runs `.github/workflows/deploy.yml`, which tests, builds, and publishes `dist/` to GitHub Pages for the `edusave` repository (`base: '/edusave/'`).
