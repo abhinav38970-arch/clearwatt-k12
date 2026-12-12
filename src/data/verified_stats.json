@@ -1,0 +1,1152 @@
+{
+ "generated": "2026-12-11",
+ "benchmarkSiteEui": 48.5,
+ "all": {
+  "schools": 2312,
+  "sqftTotal": 257580974,
+  "aboveNational": 1818,
+  "pctAboveNational": 78.6,
+  "atLeast2xNational": 257,
+  "wnRows": 2271,
+  "wnAboveNational": 1876,
+  "pctWnAboveNational": 82.6,
+  "aboveOwnCityMedian": 1153,
+  "pctAboveOwnCityMedian": 49.9,
+  "atLeast1_5xCityMedian": 236,
+  "scored": 2285,
+  "scoreBelow50": 746,
+  "scoreBelow75": 1444,
+  "annualEnergyBillUsd": 392760004,
+  "recoverableUsdVsNational": 86587531,
+  "uncappedExcessUsdVsNational": 117261167,
+  "uncappedExcessKbtu": 5262890585,
+  "recoverableKbtuVsNational": 3868315829,
+  "recoverableUsdVsWeatherNormalized": 94200558,
+  "recoverableUsdVsCityMedian": 43104617,
+  "recoverableKbtuVsCityMedian": 1935420686,
+  "recoverableCo2eTons": 276724,
+  "ghgRows": 2303,
+  "medianSiteEui": 64.8,
+  "medianWnEui": 70.4,
+  "siteEuiQuartiles": [
+   51.0,
+   64.8,
+   79.2
+  ],
+  "buildingsHittingThe30pctCap": 974,
+  "flaggedRowsAny": 27,
+  "dataYearCounts": {
+   "Chicago": {
+    "2015": 8,
+    "2016": 3,
+    "2017": 6,
+    "2018": 10,
+    "2019": 2,
+    "2020": 134,
+    "2021": 14,
+    "2022": 15,
+    "2023": 351
+   },
+   "New York City": {
+    "2021": 1619
+   },
+   "Seattle": {
+    "2016": 1,
+    "2018": 1,
+    "2020": 1,
+    "2023": 1,
+    "2025": 146
+   }
+  }
+ },
+ "byCity": {
+  "Chicago": {
+   "schools": 543,
+   "sqftTotal": 66782957,
+   "aboveNational": 493,
+   "pctAboveNational": 90.8,
+   "atLeast2xNational": 83,
+   "wnRows": 541,
+   "wnAboveNational": 507,
+   "pctWnAboveNational": 93.7,
+   "aboveOwnCityMedian": 271,
+   "pctAboveOwnCityMedian": 49.9,
+   "atLeast1_5xCityMedian": 42,
+   "scored": 542,
+   "scoreBelow50": 294,
+   "scoreBelow75": 448,
+   "annualEnergyBillUsd": 100566036,
+   "recoverableUsdVsNational": 25171667,
+   "uncappedExcessUsdVsNational": 35205045,
+   "uncappedExcessKbtu": 1719187434,
+   "recoverableKbtuVsNational": 1226705168,
+   "recoverableUsdVsWeatherNormalized": 27423385,
+   "recoverableUsdVsCityMedian": 10604547,
+   "recoverableKbtuVsCityMedian": 522199610,
+   "recoverableCo2eTons": 104023,
+   "ghgRows": 541,
+   "medianSiteEui": 72.2,
+   "medianWnEui": 80.4
+  },
+  "New York City": {
+   "schools": 1619,
+   "sqftTotal": 178921553,
+   "aboveNational": 1298,
+   "pctAboveNational": 80.2,
+   "atLeast2xNational": 172,
+   "wnRows": 1582,
+   "wnAboveNational": 1345,
+   "pctWnAboveNational": 85.0,
+   "aboveOwnCityMedian": 807,
+   "pctAboveOwnCityMedian": 49.8,
+   "atLeast1_5xCityMedian": 175,
+   "scored": 1595,
+   "scoreBelow50": 426,
+   "scoreBelow75": 930,
+   "annualEnergyBillUsd": 281660015,
+   "recoverableUsdVsNational": 61062229,
+   "uncappedExcessUsdVsNational": 81638809,
+   "uncappedExcessKbtu": 3525252961,
+   "recoverableKbtuVsNational": 2626031948,
+   "recoverableUsdVsWeatherNormalized": 66458316,
+   "recoverableUsdVsCityMedian": 31541409,
+   "recoverableKbtuVsCityMedian": 1367959715,
+   "recoverableCo2eTons": 172212,
+   "ghgRows": 1618,
+   "medianSiteEui": 64.3,
+   "medianWnEui": 69.7
+  },
+  "Seattle": {
+   "schools": 150,
+   "sqftTotal": 11876464,
+   "aboveNational": 27,
+   "pctAboveNational": 18.0,
+   "atLeast2xNational": 2,
+   "wnRows": 148,
+   "wnAboveNational": 24,
+   "pctWnAboveNational": 16.2,
+   "aboveOwnCityMedian": 75,
+   "pctAboveOwnCityMedian": 50.0,
+   "atLeast1_5xCityMedian": 19,
+   "scored": 148,
+   "scoreBelow50": 26,
+   "scoreBelow75": 66,
+   "annualEnergyBillUsd": 10533953,
+   "recoverableUsdVsNational": 353635,
+   "uncappedExcessUsdVsNational": 417313,
+   "uncappedExcessKbtu": 18450190,
+   "recoverableKbtuVsNational": 15578713,
+   "recoverableUsdVsWeatherNormalized": 318857,
+   "recoverableUsdVsCityMedian": 958661,
+   "recoverableKbtuVsCityMedian": 45261361,
+   "recoverableCo2eTons": 488,
+   "ghgRows": 144,
+   "medianSiteEui": 35.4,
+   "medianWnEui": 34.2
+  }
+ },
+ "excludingFlagged": {
+  "schools": 2285,
+  "sqftTotal": 255889853,
+  "aboveNational": 1814,
+  "pctAboveNational": 79.4,
+  "atLeast2xNational": 257,
+  "wnRows": 2246,
+  "wnAboveNational": 1871,
+  "pctWnAboveNational": 83.3,
+  "aboveOwnCityMedian": 1148,
+  "pctAboveOwnCityMedian": 50.2,
+  "atLeast1_5xCityMedian": 236,
+  "scored": 2262,
+  "scoreBelow50": 743,
+  "scoreBelow75": 1437,
+  "annualEnergyBillUsd": 392060556,
+  "recoverableUsdVsNational": 86519582,
+  "uncappedExcessUsdVsNational": 117175640,
+  "uncappedExcessKbtu": 5258859161,
+  "recoverableKbtuVsNational": 3865130098,
+  "recoverableUsdVsWeatherNormalized": 94118889,
+  "recoverableUsdVsCityMedian": 43053218,
+  "recoverableKbtuVsCityMedian": 1933275638,
+  "recoverableCo2eTons": 276529,
+  "ghgRows": 2282,
+  "medianSiteEui": 65.0,
+  "medianWnEui": 70.6
+ },
+ "flaggedRows": 27,
+ "flagBreakdown": {
+  "lowEui": 13,
+  "lowOccupancy": 11,
+  "seattleNotCompliant": 5
+ },
+ "cityMedianEui": {
+  "Chicago": 72.2,
+  "New York City": 64.3,
+  "Seattle": 35.4
+ },
+ "cityMedianEuiExcludingFlagged": {
+  "Chicago": 72.5,
+  "New York City": 64.5,
+  "Seattle": 35.5
+ },
+ "cityMedianWnEui": {
+  "Chicago": 80.4,
+  "New York City": 69.7,
+  "Seattle": 34.2
+ },
+ "top10ByEuiVsCityMedian": [
+  {
+   "city": "New York City",
+   "id": "6175773",
+   "name": "Mow Hall #1",
+   "address": "5260 Fieldston Road Bronx",
+   "dataYear": 2021,
+   "sqft": 30186.0,
+   "siteEUI": 292.9,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 4.56,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 235074,
+   "recoverableCost": 70522
+  },
+  {
+   "city": "New York City",
+   "id": "6624158",
+   "name": "1275 36th Street",
+   "address": "1275 36th Street",
+   "dataYear": 2021,
+   "sqft": 59000.0,
+   "siteEUI": 273.8,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 4.26,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 254475,
+   "recoverableCost": 76343
+  },
+  {
+   "city": "New York City",
+   "id": "1836662",
+   "name": "X886-0201290",
+   "address": "124 Eames Place",
+   "dataYear": 2021,
+   "sqft": 14400.0,
+   "siteEUI": 243.9,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 3.79,
+   "energyStarScore": 2.0,
+   "annualEnergyCost": 75775,
+   "recoverableCost": 22733
+  },
+  {
+   "city": "New York City",
+   "id": "6168561",
+   "name": "South Bronx Charter School",
+   "address": "164 Bruckner Blvd",
+   "dataYear": 2021,
+   "sqft": 39614.0,
+   "siteEUI": 228.8,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 3.56,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 168859,
+   "recoverableCost": 50658
+  },
+  {
+   "city": "New York City",
+   "id": "21354625",
+   "name": "DOE_7244_Q143, Q937 Campus: Q143",
+   "address": "34-74 113th St",
+   "dataYear": 2021,
+   "sqft": 67200.0,
+   "siteEUI": 224.6,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 3.49,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 307915,
+   "recoverableCost": 92375
+  },
+  {
+   "city": "Seattle",
+   "id": "20917",
+   "name": "ST JOHN SCHOOL",
+   "address": "7900 1ST AVE NW",
+   "dataYear": 2025,
+   "sqft": 28820.0,
+   "siteEUI": 118.7,
+   "cityMedianEui": 35.4,
+   "euiVsCityMedian": 3.35,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 86491,
+   "recoverableCost": 25947
+  },
+  {
+   "city": "New York City",
+   "id": "1836694",
+   "name": "Q809-0401091",
+   "address": "221-21 Corbett Road",
+   "dataYear": 2021,
+   "sqft": 23060.0,
+   "siteEUI": 211.7,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 3.29,
+   "energyStarScore": 3.0,
+   "annualEnergyCost": 63493,
+   "recoverableCost": 19048
+  },
+  {
+   "city": "New York City",
+   "id": "6564032",
+   "name": "The Calhoun School",
+   "address": "433 West End Ave",
+   "dataYear": 2021,
+   "sqft": 46851.0,
+   "siteEUI": 206.4,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 3.21,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 293160,
+   "recoverableCost": 87948
+  },
+  {
+   "city": "New York City",
+   "id": "1634395",
+   "name": "X002-0200040",
+   "address": "1365 Fulton Avenue",
+   "dataYear": 2021,
+   "sqft": 91300.0,
+   "siteEUI": 204.7,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 3.18,
+   "energyStarScore": 4.0,
+   "annualEnergyCost": 230686,
+   "recoverableCost": 69206
+  },
+  {
+   "city": "New York City",
+   "id": "6579191",
+   "name": "0213-Our Lady of Mt. Carmel - School",
+   "address": "2437 - 2471 Bathgate Avenue",
+   "dataYear": 2021,
+   "sqft": 37184.0,
+   "siteEUI": 203.6,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 3.17,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 203983,
+   "recoverableCost": 61195
+  }
+ ],
+ "top10ByEnergyStarAsc": [
+  {
+   "city": "New York City",
+   "id": "6175773",
+   "name": "Mow Hall #1",
+   "address": "5260 Fieldston Road Bronx",
+   "dataYear": 2021,
+   "sqft": 30186.0,
+   "siteEUI": 292.9,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 4.56,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 235074,
+   "recoverableCost": 70522
+  },
+  {
+   "city": "New York City",
+   "id": "6624158",
+   "name": "1275 36th Street",
+   "address": "1275 36th Street",
+   "dataYear": 2021,
+   "sqft": 59000.0,
+   "siteEUI": 273.8,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 4.26,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 254475,
+   "recoverableCost": 76343
+  },
+  {
+   "city": "New York City",
+   "id": "6168561",
+   "name": "South Bronx Charter School",
+   "address": "164 Bruckner Blvd",
+   "dataYear": 2021,
+   "sqft": 39614.0,
+   "siteEUI": 228.8,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 3.56,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 168859,
+   "recoverableCost": 50658
+  },
+  {
+   "city": "New York City",
+   "id": "21354625",
+   "name": "DOE_7244_Q143, Q937 Campus: Q143",
+   "address": "34-74 113th St",
+   "dataYear": 2021,
+   "sqft": 67200.0,
+   "siteEUI": 224.6,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 3.49,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 307915,
+   "recoverableCost": 92375
+  },
+  {
+   "city": "Seattle",
+   "id": "20917",
+   "name": "ST JOHN SCHOOL",
+   "address": "7900 1ST AVE NW",
+   "dataYear": 2025,
+   "sqft": 28820.0,
+   "siteEUI": 118.7,
+   "cityMedianEui": 35.4,
+   "euiVsCityMedian": 3.35,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 86491,
+   "recoverableCost": 25947
+  },
+  {
+   "city": "New York City",
+   "id": "6564032",
+   "name": "The Calhoun School",
+   "address": "433 West End Ave",
+   "dataYear": 2021,
+   "sqft": 46851.0,
+   "siteEUI": 206.4,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 3.21,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 293160,
+   "recoverableCost": 87948
+  },
+  {
+   "city": "New York City",
+   "id": "6579191",
+   "name": "0213-Our Lady of Mt. Carmel - School",
+   "address": "2437 - 2471 Bathgate Avenue",
+   "dataYear": 2021,
+   "sqft": 37184.0,
+   "siteEUI": 203.6,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 3.17,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 203983,
+   "recoverableCost": 61195
+  },
+  {
+   "city": "New York City",
+   "id": "2947295",
+   "name": "The New York Institute for Special Education",
+   "address": "999 Pelham Parkway North",
+   "dataYear": 2021,
+   "sqft": 135568.0,
+   "siteEUI": 202.0,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 3.14,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 393623,
+   "recoverableCost": 118087
+  },
+  {
+   "city": "New York City",
+   "id": "6308730",
+   "name": "3901 Fieldston Road",
+   "address": "3901 Fieldston Road",
+   "dataYear": 2021,
+   "sqft": 146757.0,
+   "siteEUI": 190.4,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 2.96,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 791551,
+   "recoverableCost": 237465
+  },
+  {
+   "city": "New York City",
+   "id": "21354156",
+   "name": "DOE_7234_Q133",
+   "address": "248-05 86th Ave",
+   "dataYear": 2021,
+   "sqft": 93883.0,
+   "siteEUI": 170.5,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 2.65,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 208088,
+   "recoverableCost": 62426
+  }
+ ],
+ "top10Note": "Excludes dataQualityFlag rows. Ranked by siteEUI / own-city median (desc); second list by ENERGY STAR score ascending (ties: higher EUI/city-median first). Not ranked by raw dollars.",
+ "nycFuelSumAssertion": {
+  "rule": "NYC itemized fuels (electricity_use_grid_purchase AS kBtu, no x3.412, + on-site generation kBtu + natural gas + oil/diesel/propane/steam/hot/chilled water) vs raw site_energy_use_kbtu, tolerance 3%",
+  "nycRows": 1619,
+  "rowsChecked": 1607,
+  "rowsMissingElecOrSite": 12,
+  "passWithin3pct": 1594,
+  "failWithin3pct": 13,
+  "strictAssertionOnReconciledRows": "PASS",
+  "medianRatio": 1.0,
+  "minRatioOnPassingRows": 0.9717,
+  "maxRatioOnPassingRows": 1.0,
+  "unreconciledRawRows": [
+   {
+    "id": "1633241",
+    "name": "M117-0100108",
+    "itemizedOverSiteEnergy": 0.773
+   },
+   {
+    "id": "1633460",
+    "name": "X114-0200157",
+    "itemizedOverSiteEnergy": 0.118
+   },
+   {
+    "id": "1633748",
+    "name": "K032-0300055",
+    "itemizedOverSiteEnergy": 0.804
+   },
+   {
+    "id": "1633867",
+    "name": "R455-0500094",
+    "itemizedOverSiteEnergy": 0.87
+   },
+   {
+    "id": "1633881",
+    "name": "M015-0100037",
+    "itemizedOverSiteEnergy": 0.692
+   },
+   {
+    "id": "1633896",
+    "name": "M083-0100084",
+    "itemizedOverSiteEnergy": 0.813
+   },
+   {
+    "id": "1633978",
+    "name": "Q073-0400064",
+    "itemizedOverSiteEnergy": 0.818
+   },
+   {
+    "id": "1634079",
+    "name": "R041-0500064",
+    "itemizedOverSiteEnergy": 0.835
+   },
+   {
+    "id": "1634229",
+    "name": "Q139-0400125",
+    "itemizedOverSiteEnergy": 0.969
+   },
+   {
+    "id": "1634281",
+    "name": "Q025-0400025",
+    "itemizedOverSiteEnergy": 0.813
+   },
+   {
+    "id": "1634319",
+    "name": "Q475-0400225",
+    "itemizedOverSiteEnergy": 0.86
+   },
+   {
+    "id": "1634333",
+    "name": "R048-0500070",
+    "itemizedOverSiteEnergy": 0.613
+   },
+   {
+    "id": "1836454",
+    "name": "R034-0500082",
+    "itemizedOverSiteEnergy": 0.759
+   }
+  ],
+  "gridKbtuEqualsKwhTimes3_412_rows": 1602,
+  "note": "The unreconciled rows are source-data gaps (itemized fuels cover <97% of reported site energy); they are tagged fuelReconciliation and the remainder is priced at the generic $0.025/kBtu."
+ },
+ "nycDuplicateBuildingPairsDropped": {
+  "count": 24,
+  "rule": "shared BIN + floor area ratio >= 0.85 + not siblings of the same campus/benchmarking group; kept the more complete, then cleaner-named record",
+  "pairs": [
+   {
+    "keptId": "4440264",
+    "keptName": "Brooklyn Friends School",
+    "droppedId": "22480734",
+    "droppedName": "375 Pearl Street",
+    "sharedBins": [
+     "3000261"
+    ],
+    "keptSqft": 77200.0,
+    "droppedSqft": 76200.0
+   },
+   {
+    "keptId": "4047221",
+    "keptName": "Leman: 41 Broad Street",
+    "droppedId": "4679798",
+    "droppedName": "41 Broad Street",
+    "sharedBins": [
+     "1000823"
+    ],
+    "keptSqft": 97962.0,
+    "droppedSqft": 91553.0
+   },
+   {
+    "keptId": "5052955",
+    "keptName": "Magen David Yeshivah: 2130 McDonald Ave",
+    "droppedId": "19496865",
+    "droppedName": "143 LAKE STREET",
+    "sharedBins": [
+     "3190438",
+     "3190466",
+     "3190467",
+     "3329353",
+     "3329354",
+     "3329355",
+     "3329356",
+     "3329357"
+    ],
+    "keptSqft": 237223.0,
+    "droppedSqft": 221704.0
+   },
+   {
+    "keptId": "6282759",
+    "keptName": "Magen David Yeshivah: 7801 Bay Parkway",
+    "droppedId": "19497800",
+    "droppedName": "7801 BAY PARKWAY",
+    "sharedBins": [
+     "3256802"
+    ],
+    "keptSqft": 45372.0,
+    "droppedSqft": 42404.0
+   },
+   {
+    "keptId": "15365337",
+    "keptName": "Rocklyn: 50-01 44th St",
+    "droppedId": "4898589",
+    "droppedName": "Q777-0401785",
+    "sharedBins": [
+     "4437370"
+    ],
+    "keptSqft": 34435.0,
+    "droppedSqft": 32900.0
+   },
+   {
+    "keptId": "1634418",
+    "keptName": "X211-0200208",
+    "droppedId": "6795262",
+    "droppedName": "560 East 179th Street",
+    "sharedBins": [
+     "2011844"
+    ],
+    "keptSqft": 48360.0,
+    "droppedSqft": 45000.0
+   },
+   {
+    "keptId": "1836739",
+    "keptName": "K286-0300285",
+    "droppedId": "21353844",
+    "droppedName": "DOE_6717_K286",
+    "sharedBins": [
+     "3204767"
+    ],
+    "keptSqft": 103200.0,
+    "droppedSqft": 103200.0
+   },
+   {
+    "keptId": "1836917",
+    "keptName": "Q885-0401324",
+    "droppedId": "6649978",
+    "droppedName": "81-11 37th Avenue",
+    "sharedBins": [
+     "4029691"
+    ],
+    "keptSqft": 74400.0,
+    "droppedSqft": 71000.0
+   },
+   {
+    "keptId": "3122823",
+    "keptName": "K610-0300343",
+    "droppedId": "21355542",
+    "droppedName": "DOE_6811_K610",
+    "sharedBins": [
+     "3066698"
+    ],
+    "keptSqft": 172800.0,
+    "droppedSqft": 172800.0
+   },
+   {
+    "keptId": "1633239",
+    "keptName": "M104-0100098",
+    "droppedId": "21355543",
+    "droppedName": "DOE_6984_M104",
+    "sharedBins": [
+     "1081671"
+    ],
+    "keptSqft": 146575.0,
+    "droppedSqft": 146575.0
+   },
+   {
+    "keptId": "1634133",
+    "keptName": "M140-0100125",
+    "droppedId": "21355544",
+    "droppedName": "DOE_7009_M140",
+    "sharedBins": [
+     "1004091"
+    ],
+    "keptSqft": 99481.0,
+    "droppedSqft": 99481.0
+   },
+   {
+    "keptId": "1634389",
+    "keptName": "M490-0100198",
+    "droppedId": "21355545",
+    "droppedName": "DOE_7075_M490",
+    "sharedBins": [
+     "1030343"
+    ],
+    "keptSqft": 524950.0,
+    "droppedSqft": 524950.0
+   },
+   {
+    "keptId": "1634545",
+    "keptName": "Q145-0400193",
+    "droppedId": "21355546",
+    "droppedName": "DOE_7246_Q145",
+    "sharedBins": [
+     "4442764"
+    ],
+    "keptSqft": 240175.0,
+    "droppedSqft": 240175.0
+   },
+   {
+    "keptId": "1634305",
+    "keptName": "Q207-0400179",
+    "droppedId": "21355547",
+    "droppedName": "DOE_7304_Q207",
+    "sharedBins": [
+     "4293311"
+    ],
+    "keptSqft": 105050.0,
+    "droppedSqft": 105050.0
+   },
+   {
+    "keptId": "1634576",
+    "keptName": "R075-0500323",
+    "droppedId": "21355548",
+    "droppedName": "DOE_7548_R075",
+    "sharedBins": [
+     "5079651"
+    ],
+    "keptSqft": 198175.0,
+    "droppedSqft": 198175.0
+   },
+   {
+    "keptId": "1633026",
+    "keptName": "X158-0200201",
+    "droppedId": "21355549",
+    "droppedName": "DOE_7734_X158",
+    "sharedBins": [
+     "2004868"
+    ],
+    "keptSqft": 224575.0,
+    "droppedSqft": 224575.0
+   },
+   {
+    "keptId": "1633292",
+    "keptName": "X435-0200226",
+    "droppedId": "21355550",
+    "droppedName": "DOE_7790_X435",
+    "sharedBins": [
+     "2011810"
+    ],
+    "keptSqft": 382925.0,
+    "droppedSqft": 382925.0
+   },
+   {
+    "keptId": "1633300",
+    "keptName": "X973-0200658",
+    "droppedId": "21355551",
+    "droppedName": "DOE_7888_X973",
+    "sharedBins": [
+     "2010604"
+    ],
+    "keptSqft": 70230.0,
+    "droppedSqft": 70230.0
+   },
+   {
+    "keptId": "6444971",
+    "keptName": "X701-0201472",
+    "droppedId": "21355571",
+    "droppedName": "DOE_10050_X701",
+    "sharedBins": [
+     "2093879"
+    ],
+    "keptSqft": 14400.0,
+    "droppedSqft": 14400.0
+   },
+   {
+    "keptId": "1634769",
+    "keptName": "R460, R462-0500088",
+    "droppedId": "21358109",
+    "droppedName": "DOE_9198_R460, R461: R460",
+    "sharedBins": [
+     "5146639"
+    ],
+    "keptSqft": 406800.0,
+    "droppedSqft": 406800.0
+   },
+   {
+    "keptId": "2818354",
+    "keptName": "1161 - Moore Catholic High School",
+    "droppedId": "8649017",
+    "droppedName": "130 Merrill Avenue",
+    "sharedBins": [
+     "5107366"
+    ],
+    "keptSqft": 125187.0,
+    "droppedSqft": 119000.0
+   },
+   {
+    "keptId": "4917435",
+    "keptName": "Yeled Vyalda 1263 38th St",
+    "droppedId": "5839473",
+    "droppedName": "1263 38th Street",
+    "sharedBins": [
+     "3394062"
+    ],
+    "keptSqft": 65400.0,
+    "droppedSqft": 73400.0
+   },
+   {
+    "keptId": "20988520",
+    "keptName": "285 Clove Road",
+    "droppedId": "6825355",
+    "droppedName": "0340-Our Lady Mt Carmel - School",
+    "sharedBins": [
+     "5089719"
+    ],
+    "keptSqft": 42240.0,
+    "droppedSqft": 42240.0
+   },
+   {
+    "keptId": "8540042",
+    "keptName": "JMCR W 26th (NY), LLC",
+    "droppedId": "10836309",
+    "droppedName": "540 W 26th St",
+    "sharedBins": [
+     "1089424"
+    ],
+    "keptSqft": 85241.0,
+    "droppedSqft": 85241.0
+   }
+  ]
+ },
+ "seattleDemolishedInactiveDropped": {
+  "count": 7,
+  "rule": "latest record demolished=true in source or name contains DEMOLISHED/INACTIVE",
+  "rows": [
+   {
+    "id": "216",
+    "name": "RAINIER BEACH HIGH SCHOOL (SPS-DISTRICT)- INACTIVE (SEE OSE ID 52044)",
+    "dataYear": 2023,
+    "sqft": 189592.0
+   },
+   {
+    "id": "27597",
+    "name": "NORTHGATE ELEMENTARY SCHOOL (SPS-DISTRICT) - DEMOLISHED",
+    "dataYear": 2021,
+    "sqft": 45423.0
+   },
+   {
+    "id": "20376",
+    "name": "KIMBALL ELEMENTARY SCHOOL (SPS-DISTRICT)- DEMOLISHED",
+    "dataYear": 2020,
+    "sqft": 55206.0
+   },
+   {
+    "id": "27205",
+    "name": "VIEWLANDS ELEMENTARY (SPS-DISTRICT)- DEMOLISHED",
+    "dataYear": 2020,
+    "sqft": 41303.0
+   },
+   {
+    "id": "21578",
+    "name": "GENESEE SCHOOL (SPS-DISTRICT)-DEMOLISHED",
+    "dataYear": 2018,
+    "sqft": 91000.0
+   },
+   {
+    "id": "26319",
+    "name": "WING LUKE ELEMENTARY SCHOOL (SPS-DISTRICT) -INACTIVE",
+    "dataYear": 2017,
+    "sqft": 53797.0
+   },
+   {
+    "id": "24408",
+    "name": "WILSON-PACIFIC (SPS-DISTRICT) DEMOLISHED",
+    "dataYear": 2015,
+    "sqft": 110830.0
+   }
+  ]
+ },
+ "weatherNormalizedCoverage": {
+  "Chicago": {
+   "rows": 541,
+   "total": 543
+  },
+  "New York City": {
+   "rows": 1582,
+   "total": 1619
+  },
+  "Seattle": {
+   "rows": 148,
+   "total": 150
+  }
+ },
+ "nycAggregateRowsDropped": {
+  "count": 143,
+  "childRowsKept": 157,
+  "ids": [
+   "12306194",
+   "12321280",
+   "12321281",
+   "12321282",
+   "12321283",
+   "12321284",
+   "12321285",
+   "12321286",
+   "12321368",
+   "12321369",
+   "12321370",
+   "12321371",
+   "12321373",
+   "12321374",
+   "12321375",
+   "12321376",
+   "12321377",
+   "15655653",
+   "18097330",
+   "18148374",
+   "19472714",
+   "19834304",
+   "20652471",
+   "21353708",
+   "21353715",
+   "21353718",
+   "21353721",
+   "21353724",
+   "21353727",
+   "21353730",
+   "21353734",
+   "21353737",
+   "21353743",
+   "21353747",
+   "21353750",
+   "21353753",
+   "21353764",
+   "21353772",
+   "21353775",
+   "21353778",
+   "21353781",
+   "21353784",
+   "21353793",
+   "21353796",
+   "21353800",
+   "21353806",
+   "21353809",
+   "21353812",
+   "21353815",
+   "21353818",
+   "21353825",
+   "21353837",
+   "21353843",
+   "21353846",
+   "21353849",
+   "21353852",
+   "21353855",
+   "21353904",
+   "21353907",
+   "21353910",
+   "21353913",
+   "21353916",
+   "21353919",
+   "21353925",
+   "21353928",
+   "21353936",
+   "21353939",
+   "21353942",
+   "21353956",
+   "21353959",
+   "21353962",
+   "21353965",
+   "21353968",
+   "21353971",
+   "21354125",
+   "21354128",
+   "21354137",
+   "21354140",
+   "21354143",
+   "21354146",
+   "21354149",
+   "21354152",
+   "21354155",
+   "21354158",
+   "21354162",
+   "21354165",
+   "21354171",
+   "21354177",
+   "21354180",
+   "21354191",
+   "21354213",
+   "21354216",
+   "21354226",
+   "21354232",
+   "21354244",
+   "21354291",
+   "21354294",
+   "21354297",
+   "21354304",
+   "21354307",
+   "21354310",
+   "21354316",
+   "21354322",
+   "21354326",
+   "21354438",
+   "21354441",
+   "21354517",
+   "21354520",
+   "21354523",
+   "21354545",
+   "21354556",
+   "21354559",
+   "21354624",
+   "21354627",
+   "21354638",
+   "21354815",
+   "21354840",
+   "21354844",
+   "21354848",
+   "21354851",
+   "21354935",
+   "21354950",
+   "21354953",
+   "21354962",
+   "21354965",
+   "21354972",
+   "21354978",
+   "21354998",
+   "21355005",
+   "21355008",
+   "21355011",
+   "21355044",
+   "21355060",
+   "21355063",
+   "21355066",
+   "4392811",
+   "5839384",
+   "6118341",
+   "6258027",
+   "6639064",
+   "6654457",
+   "6679593",
+   "7094684"
+  ]
+ },
+ "teacherEquivalentsAt100k": 866,
+ "spotChecks": [
+  {
+   "city": "Chicago",
+   "name": "Whitney Young -CPS",
+   "address": "211 S Laflin St",
+   "dataYear": 2022,
+   "sqft": 430443.0,
+   "siteEUI": 154.0,
+   "weatherNormalizedEui": 159.6,
+   "cityMedianEui": 72.2,
+   "euiVsCityMedian": 2.13,
+   "energyStarScore": 3.0,
+   "annualEnergyCost": 1429589,
+   "recoverableCost": 428877,
+   "recoverableCo2Tons": 1665.2
+  },
+  {
+   "city": "Chicago",
+   "name": "Julian HS -CPS",
+   "address": "10330 S Elizabeth St",
+   "dataYear": 2020,
+   "sqft": 266404.0,
+   "siteEUI": 130.1,
+   "weatherNormalizedEui": 136.5,
+   "cityMedianEui": 72.2,
+   "euiVsCityMedian": 1.8,
+   "energyStarScore": 5.0,
+   "annualEnergyCost": 802644,
+   "recoverableCost": 240793,
+   "recoverableCo2Tons": 1032.4
+  },
+  {
+   "city": "Chicago",
+   "name": "Northside Prep HS",
+   "address": "5501 N Kedzie Ave",
+   "dataYear": 2023,
+   "sqft": 222600.0,
+   "siteEUI": 129.9,
+   "weatherNormalizedEui": 140.8,
+   "cityMedianEui": 72.2,
+   "euiVsCityMedian": 1.8,
+   "energyStarScore": 3.0,
+   "annualEnergyCost": 680233,
+   "recoverableCost": 204070,
+   "recoverableCo2Tons": 808.6
+  },
+  {
+   "city": "Chicago",
+   "name": "Farragut Career Academy HS -CPS",
+   "address": "2345 S Christiana Ave",
+   "dataYear": 2020,
+   "sqft": 359255.0,
+   "siteEUI": 102.4,
+   "weatherNormalizedEui": 106.1,
+   "cityMedianEui": 72.2,
+   "euiVsCityMedian": 1.42,
+   "energyStarScore": 4.0,
+   "annualEnergyCost": 1149214,
+   "recoverableCost": 344764,
+   "recoverableCo2Tons": 1434.4
+  },
+  {
+   "city": "New York City",
+   "name": "Mow Hall #1",
+   "address": "5260 Fieldston Road Bronx",
+   "dataYear": 2021,
+   "sqft": 30186.0,
+   "siteEUI": 292.9,
+   "weatherNormalizedEui": 312.7,
+   "cityMedianEui": 64.3,
+   "euiVsCityMedian": 4.56,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 235074,
+   "recoverableCost": 70522,
+   "recoverableCo2Tons": 172.7
+  },
+  {
+   "city": "Seattle",
+   "name": "ST JOHN SCHOOL",
+   "address": "7900 1ST AVE NW",
+   "dataYear": 2025,
+   "sqft": 28820.0,
+   "siteEUI": 118.7,
+   "weatherNormalizedEui": 112.9,
+   "cityMedianEui": 35.4,
+   "euiVsCityMedian": 3.35,
+   "energyStarScore": 1.0,
+   "annualEnergyCost": 86491,
+   "recoverableCost": 25947,
+   "recoverableCo2Tons": 26.9
+  }
+ ],
+ "assertions": {
+  "noRowsMissingNewFields": true,
+  "excessKbtuRemoved": true,
+  "recoverableKbtuAtMost30pctOfUse": true,
+  "uniqueCityIds": true,
+  "rowCount": 2312
+ },
+ "howToCrossCheck": "Every number is recomputed from schools_benchmark.json by run_build.py/finalize_stats.py (raw/ -> JSON). Recoverable $ = min((siteEUI-48.5)*sqft, 0.30*siteEnergyKbtu)*costRate. 'Flagged' = dataQualityFlag != null (kept in totals, excluded from top-10 lists)."
+}
